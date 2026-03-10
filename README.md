@@ -1,70 +1,82 @@
-# Getting Started with Create React App
+# ✅ CollabTodo
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A collaborative task management app built with React. Designed to help teams manage, assign, and track tasks in real time.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Live Demo
+🔗 [collabtodo.vercel.app](https://collabtodo.vercel.app) *(coming soon)*
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
+## 📸 Features
+
+- **👥 Multi-user Collaboration** — Switch between team members and see tasks from each perspective
+- **✅ Task Management** — Add, complete, and delete tasks with one click
+- **🏷️ Tags & Priorities** — Categorize tasks by type (Design, Backend, Bug, etc.) and priority (High, Medium, Low)
+- **📅 Due Dates** — Set deadlines with automatic overdue and today indicators
+- **💬 Comments** — Leave threaded comments on any task, with author and timestamp
+- **⠿ Drag & Drop** — Reorder tasks by dragging them up or down
+- **📊 Activity Log** — See a live feed of who did what and when
+- **📈 Progress Bar** — Visual progress indicator across all tasks
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| React | Frontend UI |
+| React Hooks | State management (useState, useRef) |
+| CSS-in-JS | Styling & animations |
+| HTML5 Drag & Drop API | Task reordering |
+
+---
+
+## 📦 Installation & Setup
+```bash
+# Clone the repository
+git clone https://github.com/JanhaviChaturvedi24/collabtodo.git
+
+# Navigate into the project
+cd collabtodo
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm start
+```
+
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📁 Project Structure
+```
+collabtodo/
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.jsx        # Main application component
+│   └── index.js       # Entry point
+├── package.json
+└── README.md
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🎯 Assignment Brief
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Built as part of a job application assignment:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+> *"Build a Todo List mobile app with collaboration feature."*
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+This app fulfills the requirement with multi-user task assignment, real-time activity tracking, commenting, and priority management.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 👩‍💻 Author
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Janhavi Chaturvedi**
+[GitHub](https://github.com/JanhaviChaturvedi24)
